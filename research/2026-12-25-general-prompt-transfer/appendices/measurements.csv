@@ -1,0 +1,91 @@
+﻿no,run_id,task,arm,arm_desc,rep,session_id,model,effort,duration_s,output_tokens,input_tokens,cache_read_tokens,reasoning_chars,final_answer,correct_vs_key,trace_file
+01,gp-urn-g0-r1,urn,G0,G0 baseline,1,cec64cca-7797-4940-95b1-b2268ed85658,deepseek-flash,high,15.1,1867,2156,41984,4763,\(\displaystyle \frac{185}{392}\),yes,traces/01_urn_G0_r1.md
+02,gp-urn-g0-r2,urn,G0,G0 baseline,2,4d384bb8-d4ab-421a-a47c-7ff277e25a4f,deepseek-flash,high,124.2,1854,1900,42240,5218,\(\displaystyle \frac{185}{392}\),yes,traces/02_urn_G0_r2.md
+03,gp-urn-g1-r1,urn,G1,G1 neutral effort control,1,ccdb3fbe-0e07-46fb-9e94-02e68be9074d,deepseek-flash,high,23.7,1568,2188,41984,4831,\(\displaystyle \frac{185}{392}\),yes,traces/03_urn_G1_r1.md
+04,gp-urn-g1-r2,urn,G1,G1 neutral effort control,2,b4e34de4-15b1-45de-b863-93c1fb803cbf,deepseek-flash,high,36.9,1808,2188,41984,5313,\(\displaystyle \frac{185}{392}\),yes,traces/04_urn_G1_r2.md
+05,gp-urn-v-r1,urn,V,V verification,1,23b68dea-79cb-4bef-aa34-82b2241d4a21,deepseek-flash,high,144.4,2030,1810,42368,5449,185/392,yes,traces/05_urn_V_r1.md
+06,gp-urn-v-r2,urn,V,V verification,2,eca736ed-7d5b-4fd8-b4f3-2c7f50a1fa53,deepseek-flash,high,23.5,1419,2194,41984,4312,185/392,yes,traces/06_urn_V_r2.md
+07,gp-urn-a-r1,urn,A,A anti-anchoring,1,cd4e5fb9-b5af-481c-b08c-44b314ebc8f7,deepseek-flash,high,153.1,2290,2196,41984,6602,\(\displaystyle \frac{185}{392}\),yes,traces/07_urn_A_r1.md
+08,gp-urn-a-r2,urn,A,A anti-anchoring,2,cb7de5dd-4199-44fe-8c8c-42a87414947b,deepseek-flash,high,182.4,3967,1812,42368,11887,\(\displaystyle \frac{185}{392}\),yes,traces/08_urn_A_r2.md
+09,gp-urn-c-r1,urn,C,C combined,1,5887149e-8783-46c4-963e-7b378f61007b,deepseek-flash,high,163.7,3313,2217,41984,9831,\(\displaystyle \frac{185}{392}\),yes,traces/09_urn_C_r1.md
+10,gp-urn-c-r2,urn,C,C combined,2,1c777c4c-c469-4c08-ab14-af42ec57fbe6,deepseek-flash,high,134.3,1920,1833,42368,5742,\(\displaystyle \frac{185}{392}\),yes,traces/10_urn_C_r2.md
+11,gp-cyc-g0-r1,cyc,G0,G0 baseline,1,13f55d86-7070-4356-9ac9-84a75cca2781,deepseek-flash,high,141.7,2658,1888,42240,7573,324,yes,traces/11_cyc_G0_r1.md
+12,gp-cyc-g0-r2,cyc,G0,G0 baseline,2,76974a58-ab75-4115-aaa8-3fd62e3bf603,deepseek-flash,high,28.9,1509,2144,41984,4066,324,yes,traces/12_cyc_G0_r2.md
+13,gp-cyc-g1-r1,cyc,G1,G1 neutral effort control,1,2328f49d-a057-4e6f-9f93-5aee89d0cd78,deepseek-flash,high,49.6,1679,1792,42368,4893,324,yes,traces/13_cyc_G1_r1.md
+14,gp-cyc-g1-r2,cyc,G1,G1 neutral effort control,2,4d99192a-6328-40dc-8ff6-6862658bf076,deepseek-flash,high,43.3,1478,2176,41984,5071,324,yes,traces/14_cyc_G1_r2.md
+15,gp-cyc-v-r1,cyc,V,V verification,1,09dcf8a9-adab-449b-9a0c-a0d81adca7ae,deepseek-flash,high,151.9,3482,1798,42368,10048,324,yes,traces/15_cyc_V_r1.md
+16,gp-cyc-v-r2,cyc,V,V verification,2,73376760-0f84-45d6-8ddc-245479ac3f0f,deepseek-flash,high,36.6,1335,2054,42112,4450,324,yes,traces/16_cyc_V_r2.md
+17,gp-cyc-a-r1,cyc,A,A anti-anchoring,1,b6116e5f-e7bc-4b11-9202-7b3605802b3d,deepseek-flash,high,322.4,1645,136,44032,4958,324,yes,traces/17_cyc_A_r1.md
+18,gp-cyc-a-r2,cyc,A,A anti-anchoring,2,e224b8eb-67d9-42b3-ae15-3583fdac7859,deepseek-flash,high,54.9,1726,1800,42368,5536,324,yes,traces/18_cyc_A_r2.md
+19,gp-cyc-c-r1,cyc,C,C combined,1,835e10a3-48ac-4cb1-8245-c449be7fea3c,deepseek-flash,high,99.5,2326,2077,42112,7279,324,yes,traces/19_cyc_C_r1.md
+20,gp-cyc-c-r2,cyc,C,C combined,2,5da807a3-93f6-483f-a7ef-89e434c786e4,deepseek-flash,high,60.8,2518,2077,42112,6937,324,yes,traces/20_cyc_C_r2.md
+21,gp-jug-g0-r1,jug,G0,G0 baseline,1,05c763ba-41f1-4a1e-bc00-c796730869af,deepseek-flash,high,521.6,11236,1901,42240,35169,9,yes,traces/21_jug_G0_r1.md
+22,gp-jug-g0-r2,jug,G0,G0 baseline,2,bedab0d4-b9ce-4fd0-8ce6-c1ba4a23c074,deepseek-flash,high,318.3,18006,2157,41984,39768,9,yes,traces/22_jug_G0_r2.md
+23,gp-jug-g1-r1,jug,G1,G1 neutral effort control,1,d1593ab0-9c90-455d-b137-6493a88aa609,deepseek-flash,high,560.3,23708,1805,42368,58041,9,yes,traces/23_jug_G1_r1.md
+24,gp-jug-g1-r2,jug,G1,G1 neutral effort control,2,46d370e0-7c4d-4a97-a933-2a39b0863c8f,deepseek-flash,high,461.3,25365,2189,41984,58937,9,yes,traces/24_jug_G1_r2.md
+25,gp-jug-v-r1,jug,V,V verification,1,0aa3a84a-b77e-418b-b584-344206f7c33a,deepseek-flash,high,559.4,27941,1811,42368,74611,9,yes,traces/25_jug_V_r1.md
+26,gp-jug-v-r2,jug,V,V verification,2,c45c4828-5edc-45af-96a3-7b6a7568f75c,deepseek-flash,high,439.0,21040,2067,42112,48080,9,yes,traces/26_jug_V_r2.md
+27,gp-jug-a-r1,jug,A,A anti-anchoring,1,1c7a0369-31e8-4eed-a8ce-816c7e7d5a9c,deepseek-flash,high,662.0,34021,1813,42368,81405,9,yes,traces/27_jug_A_r1.md
+28,gp-jug-a-r2,jug,A,A anti-anchoring,2,fb7cafd4-f6b3-4d11-8b3b-f7fe39e49447,deepseek-flash,high,542.9,37667,2069,42112,93896,9,yes,traces/28_jug_A_r2.md
+29,gp-jug-c-r1,jug,C,C combined,1,d5f4e239-a672-49b0-a7c6-cba60e74935a,deepseek-flash,high,496.2,28221,2090,42112,67201,9,yes,traces/29_jug_C_r1.md
+30,gp-jug-c-r2,jug,C,C combined,2,8570eb51-faf1-48a7-b42d-347828c2e087,deepseek-flash,high,581.6,30463,2090,42112,68758,9,yes,traces/30_jug_C_r2.md
+31,gp-num-g0-r1,num,G0,G0 baseline,1,3eb298d6-4091-4372-aeeb-66c4554fe012,deepseek-flash,high,233.7,7726,2099,41984,20627,10,yes,traces/31_num_G0_r1.md
+32,gp-num-g0-r2,num,G0,G0 baseline,2,c01af6d2-06fb-4e5e-b282-d81e4e22d857,deepseek-flash,high,244.6,7930,1843,42240,20653,10,yes,traces/32_num_G0_r2.md
+33,gp-num-g1-r1,num,G1,G1 neutral effort control,1,11abfa8c-0f14-4150-93c5-a70b0aa07265,deepseek-flash,high,535.9,12945,2131,41984,31803,10,yes,traces/33_num_G1_r1.md
+34,gp-num-g1-r2,num,G1,G1 neutral effort control,2,39032540-7063-484e-b2e1-b1a19ebfb7b5,deepseek-flash,high,287.9,8596,1875,42240,22850,10,yes,traces/34_num_G1_r2.md
+35,gp-num-v-r1,num,V,V verification,1,cc2a657d-dfec-46ae-be1a-4ddabed463f3,deepseek-flash,high,437.8,10014,1881,42240,26176,10,yes,traces/35_num_V_r1.md
+36,gp-num-v-r2,num,V,V verification,2,c92cce49-97bf-4094-bae8-6a4054b44279,deepseek-flash,high,384.6,9331,2009,42112,24994,10,yes,traces/36_num_V_r2.md
+37,gp-num-a-r1,num,A,A anti-anchoring,1,d0df4786-6c5a-434a-a097-96c82cde0ad2,deepseek-flash,high,375.6,9089,2011,42112,24277,10,yes,traces/37_num_A_r1.md
+38,gp-num-a-r2,num,A,A anti-anchoring,2,6a25b595-22f2-41bc-8a81-dbe4175b5aa3,deepseek-flash,high,206.8,7243,1883,42240,18607,10,yes,traces/38_num_A_r2.md
+39,gp-num-c-r1,num,C,C combined,1,2df04dff-cfa5-43c9-bee1-798b2b92a0d8,deepseek-flash,high,206.6,7614,2032,42112,19797,10,yes,traces/39_num_C_r1.md
+40,gp-num-c-r2,num,C,C combined,2,2b6871ce-6e19-4aab-a757-3f90ef093fc5,deepseek-flash,high,267.5,8031,2032,42112,21602,10,yes,traces/40_num_C_r2.md
+41,gp-sp-g0-r1,sp,G0,G0 baseline,1,592316bf-f65e-4eb7-ae20-fca71ec7dc8f,deepseek-flash,high,344.8,13569,1816,42368,29300,"(7,18)",yes,traces/41_sp_G0_r1.md
+42,gp-sp-g0-r2,sp,G0,G0 baseline,2,3bd9c540-48ab-44e5-aab2-b7a84472a3ff,deepseek-flash,high,360.8,14023,2200,41984,31271,"(7,18)",yes,traces/42_sp_G0_r2.md
+43,gp-sp-g1-r1,sp,G1,G1 neutral effort control,1,d1c76665-66c9-43d8-934f-15a3c7e29c28,deepseek-flash,high,332.7,12674,2232,41984,27550,"(7,18)",yes,traces/43_sp_G1_r1.md
+44,gp-sp-g1-r2,sp,G1,G1 neutral effort control,2,00d9301a-7d43-4f46-ab33-ca6571796e0c,deepseek-flash,high,402.5,18519,1848,42368,46927,"(7,18)",yes,traces/44_sp_G1_r2.md
+45,gp-sp-v-r1,sp,V,V verification,1,de2d8368-2441-40e3-bbb8-1c504c0cd271,deepseek-flash,high,344.5,12156,1854,42368,29052,"(7,18)",yes,traces/45_sp_V_r1.md
+46,gp-sp-v-r2,sp,V,V verification,2,82041de2-f841-498c-866b-3907c5521cd7,deepseek-flash,high,390.7,16058,2110,42112,38452,"(7,18)",yes,traces/46_sp_V_r2.md
+47,gp-sp-a-r1,sp,A,A anti-anchoring,1,ceb7d665-7900-4216-a8d1-936be0622728,deepseek-flash,high,374.0,22198,1856,42368,59129,"(7,18)",yes,traces/47_sp_A_r1.md
+48,gp-sp-a-r2,sp,A,A anti-anchoring,2,e89db359-85a4-47fb-8c09-63c60c3080eb,deepseek-flash,high,322.0,10220,2112,42112,24192,"(7,18)",yes,traces/48_sp_A_r2.md
+49,gp-sp-c-r1,sp,C,C combined,1,4bab71b0-9b7e-4e95-b880-1c997eeca24f,deepseek-flash,high,396.5,16624,2133,42112,39325,"(7,18)",yes,traces/49_sp_C_r1.md
+50,gp-sp-c-r2,sp,C,C combined,2,8cd4dd06-bf6b-4197-98cc-2363daa8d52f,deepseek-flash,high,381.9,14223,2133,42112,29892,"(7,18)",yes,traces/50_sp_C_r2.md
+51,gp-py-g0-r1,py,G0,G0 baseline,1,829587c3-636c-45bb-a410-ddc075c2fb5c,deepseek-flash,high,6.4,101,2134,41984,268,27,yes,traces/51_py_G0_r1.md
+52,gp-py-g0-r2,py,G0,G0 baseline,2,5189180e-1bb5-47a1-ad8b-6bc226b679be,deepseek-flash,high,6.7,85,1878,42240,150,27,yes,traces/52_py_G0_r2.md
+53,gp-py-g1-r1,py,G1,G1 neutral effort control,1,6cc7ef20-c59f-43c6-a0b7-6379ef0cdbb7,deepseek-flash,high,50.7,186,2166,41984,609,27,yes,traces/53_py_G1_r1.md
+54,gp-py-g1-r2,py,G1,G1 neutral effort control,2,a445d623-898e-4a38-9748-a748cffb0170,deepseek-flash,high,20.6,78,1910,42240,131,27,yes,traces/54_py_G1_r2.md
+55,gp-py-v-r1,py,V,V verification,1,b4ec521b-d061-460c-8347-2da02177cc18,deepseek-flash,high,63.7,123,2044,42112,332,27,yes,traces/55_py_V_r1.md
+56,gp-py-v-r2,py,V,V verification,2,8e9e502f-e2ec-4509-9875-d2d3f5b08e31,deepseek-flash,high,63.5,130,2044,42112,410,27,yes,traces/56_py_V_r2.md
+57,gp-py-a-r1,py,A,A anti-anchoring,1,6ce80ed4-ff4e-411d-9620-3893b7a46e3f,deepseek-flash,high,111.4,264,1790,42368,907,27,yes,traces/57_py_A_r1.md
+58,gp-py-a-r2,py,A,A anti-anchoring,2,9b6307ec-037e-4caa-93cc-7d1dbcc335cc,deepseek-flash,high,49.5,110,2046,42112,257,27,yes,traces/58_py_A_r2.md
+59,gp-py-c-r1,py,C,C combined,1,17cfafe3-52ea-473e-84ac-0f605395e422,deepseek-flash,high,103.1,282,2067,42112,1030,27,yes,traces/59_py_C_r1.md
+60,gp-py-c-r2,py,C,C combined,2,e52f1008-6f04-4d6a-8748-33d7a8312864,deepseek-flash,high,61.7,150,2067,42112,377,27,yes,traces/60_py_C_r2.md
+61,gp-box-g0-r1,box,G0,G0 baseline,1,58ab1f4d-2078-4047-85a9-e133ccce8895,deepseek-flash,high,683.7,43643,2143,41984,139994,7,yes,traces/61_box_G0_r1.md
+62,gp-box-g0-r2,box,G0,G0 baseline,2,007e6a90-1b1e-4807-9e91-caafe0ef6a70,deepseek-flash,high,1216.6,49957,2143,41984,155433,7,yes,traces/62_box_G0_r2.md
+63,gp-box-g1-r1,box,G1,G1 neutral effort control,1,8f7464e4-21da-409d-bcff-385d6b8f895e,deepseek-flash,high,1401.9,55717,1791,42368,171641,6,no,traces/63_box_G1_r1.md
+64,gp-box-g1-r2,box,G1,G1 neutral effort control,2,a4d9006c-03e3-470b-9e14-2d644e69573e,deepseek-flash,high,1445.0,66690,2175,41984,209963,6,no,traces/64_box_G1_r2.md
+65,gp-box-v-r1,box,V,V verification,1,867863f5-c90a-4af7-9c5c-d666e4a0d9e4,deepseek-flash,high,1344.3,49090,2053,42112,158735,6,no,traces/65_box_V_r1.md
+66,gp-box-v-r2,box,V,V verification,2,2b7425ad-3164-4168-95fd-3c4304f9003a,deepseek-flash,high,1435.0,61552,2053,42112,197686,7,yes,traces/66_box_V_r2.md
+67,gp-box-a-r1,box,A,A anti-anchoring,1,861b61d0-0904-476d-80c4-db908268333d,deepseek-flash,high,1415.4,59839,1799,42368,179216,7,yes,traces/67_box_A_r1.md
+68,gp-box-a-r2,box,A,A anti-anchoring,2,ec236173-f5df-4daa-8360-ad297e596063,deepseek-flash,high,1178.2,49805,2055,42112,153304,6,no,traces/68_box_A_r2.md
+69,gp-box-c-r1,box,C,C combined,1,b9330cee-7dfc-418d-9762-93c871146519,deepseek-flash,high,1439.6,63662,2076,42112,198336,6,no,traces/69_box_C_r1.md
+70,gp-box-c-r2,box,C,C combined,2,75cfe10c-fff5-4280-b117-07a129d9c7c1,deepseek-flash,high,1427.5,60281,1820,42368,191177,7,yes,traces/70_box_C_r2.md
+71,gp-sph-g0-r1,sph,G0,G0 baseline,1,ee45c9b7-5d7f-4b02-99ec-faf1f091845e,deepseek-flash,high,391.6,49960,2201,41984,116987,"(24,35)",yes,traces/71_sph_G0_r1.md
+72,gp-sph-g0-r2,sph,G0,G0 baseline,2,609e08ae-4c24-4574-a84c-c6014e2cb785,deepseek-flash,high,580.4,41212,2201,41984,88673,"(24,35)",yes,traces/72_sph_G0_r2.md
+73,gp-sph-g1-r1,sph,G1,G1 neutral effort control,1,ca73d64f-3758-4041-9309-faefa76be802,deepseek-flash,high,549.8,32906,1849,42368,82330,"(24,35)",yes,traces/73_sph_G1_r1.md
+74,gp-sph-g1-r2,sph,G1,G1 neutral effort control,2,b82b7799-f7f1-4ee8-91b1-45eac168da53,deepseek-flash,high,500.6,32188,2105,42112,82196,"(24,35)",yes,traces/74_sph_G1_r2.md
+75,gp-sph-v-r1,sph,V,V verification,1,8ddd91fd-cbd1-4c86-a86b-7cb83194cb16,deepseek-flash,high,332.5,37018,2111,42112,82867,"(24,35)",yes,traces/75_sph_V_r1.md
+76,gp-sph-v-r2,sph,V,V verification,2,2034948b-9f24-41d7-a387-b0f42dbf8b5e,deepseek-flash,high,764.7,30871,1855,42368,79021,"(24,35)",yes,traces/76_sph_V_r2.md
+77,gp-sph-a-r1,sph,A,A anti-anchoring,1,45d6607e-7911-455a-bded-41e31b42b692,deepseek-flash,high,413.0,30861,2113,42112,77957,"(24,35)",yes,traces/77_sph_A_r1.md
+78,gp-sph-a-r2,sph,A,A anti-anchoring,2,c32c349b-5c3a-4811-8256-2dff40ffd035,deepseek-flash,high,527.3,52843,2113,42112,128008,"(24,35)",yes,traces/78_sph_A_r2.md
+79,gp-sph-c-r1,sph,C,C combined,1,bf105f5b-036f-4b3e-9a42-7eddd1d48090,deepseek-flash,high,601.4,26525,2134,42112,68354,"(24,35)",yes,traces/79_sph_C_r1.md
+80,gp-sph-c-r2,sph,C,C combined,2,000e9609-b606-4c8c-a572-076f74f7c634,deepseek-flash,high,567.0,19723,1878,42368,56289,"(24,35)",yes,traces/80_sph_C_r2.md
+81,gp-urnh-g0-r1,urnh,G0,G0 baseline,1,39e11a02-07f5-44a5-a0c4-c26f354d52c0,deepseek-flash,high,134.9,3819,1901,42240,9462,\(\displaystyle \frac{143953}{296786}\),yes,traces/81_urnh_G0_r1.md
+82,gp-urnh-g0-r2,urnh,G0,G0 baseline,2,adeffb9a-298c-4b4c-8c01-8faf7005a901,deepseek-flash,high,117.7,3494,2157,41984,8275,143953/296786,yes,traces/82_urnh_G0_r2.md
+83,gp-urnh-g1-r1,urnh,G1,G1 neutral effort control,1,afa843e4-7881-413c-ad2e-2c9201bb7f88,deepseek-flash,high,243.5,5723,2189,41984,16868,\(\displaystyle \frac{143953}{296786}\),yes,traces/83_urnh_G1_r1.md
+84,gp-urnh-g1-r2,urnh,G1,G1 neutral effort control,2,cbfb3e89-ad29-4329-93f7-f7939d61634b,deepseek-flash,high,250.7,6259,2189,41984,18211,143953/296786,yes,traces/84_urnh_G1_r2.md
+85,gp-urnh-v-r1,urnh,V,V verification,1,97a1a212-d852-4c26-9b29-c96c9180c4bd,deepseek-flash,high,170.1,3967,2067,42112,10038,\(\displaystyle \frac{143953}{296786}\),yes,traces/85_urnh_V_r1.md
+86,gp-urnh-v-r2,urnh,V,V verification,2,23ab0b10-e037-4c00-aeeb-0ae4a39656a7,deepseek-flash,high,195.1,4181,2067,42112,11336,\(\displaystyle \frac{143953}{296786}\),yes,traces/86_urnh_V_r2.md
+87,gp-urnh-a-r1,urnh,A,A anti-anchoring,1,499ea657-eb8c-4277-84c2-8d5286a44baa,deepseek-flash,high,150.6,3648,2069,42112,9991,\[ \frac{143953}{296786} \],yes,traces/87_urnh_A_r1.md
+88,gp-urnh-a-r2,urnh,A,A anti-anchoring,2,587bede2-a1d6-4f26-a293-cab17de72317,deepseek-flash,high,234.1,5702,2069,42112,16317,\(\displaystyle \frac{143953}{296786}\),yes,traces/88_urnh_A_r2.md
+89,gp-urnh-c-r1,urnh,C,C combined,1,d074c9f3-510c-4a06-91cf-e8c54477c0ed,deepseek-flash,high,183.1,4093,2090,42112,10703,\(\displaystyle \frac{143953}{296786}\),yes,traces/89_urnh_C_r1.md
+90,gp-urnh-c-r2,urnh,C,C combined,2,b61c2335-4395-4a76-aaf7-222d395e3c03,deepseek-flash,high,256.7,6134,1834,42368,16893,143953/296786,yes,traces/90_urnh_C_r2.md

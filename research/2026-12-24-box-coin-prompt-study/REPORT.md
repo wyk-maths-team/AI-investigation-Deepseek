@@ -7,6 +7,8 @@
 **受试系统：** DeepSeek Harness 子智能体，`deepseek-official / deepseek-flash`，`reasoningEffort=high`  
 **版本控制：** `AI-investigation-Deepseek` 仓库，`research/2026-12-24-box-coin-prompt-study/`
 
+> **效度更正（2026-12-25，R1）：** 本报告实验三的 `micro / short / quest` 提示包含“规范形、对偶、经典结构、不变量、返回值编码”等与本题解法直接对应的线索，属于**问题特异性 elicitation**，不能作为通用解题能力提升的证据。去除题目线索后的通用认知提示词对照实验见 [2026-12-25 后续报告](../2026-12-25-general-prompt-transfer/REPORT.md)（核心六题天花板、90 次响应；通用提示未显示准确率收益且增加推理成本）。阅读本文实验三时请以该更正为界。
+
 ---
 
 ## 摘要
